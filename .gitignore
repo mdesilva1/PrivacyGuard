@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Raw source datasets
+data/raw/
+
+# Temporary debugging script
+debug_failures.py
+
+# Jupyter temporary files
+.ipynb_checkpoints/
